@@ -1,0 +1,45 @@
+{
+
+"name": "BlockShell #1: Kisavi",
+
+"description": "An exclusive Web3 mascot representing Kisavi's blockchain portfolio, built during a full-stack Web3 sprint.",
+
+"image": "ipfs://QmTMhws26vEPmbHMWnoKt9ZhkeBsAQYRGZV8qNWbLPQYou",
+
+"attributes": [
+
+{
+
+"trait_type": "Character",
+
+"value": "Turtle"
+
+},
+
+{
+
+"trait_type": "Headwear",
+
+"value": "Bitcoin Cap"
+
+},
+
+{
+
+"trait_type": "Apparel",
+
+"value": "Kisavi Orange Jersey"
+
+},
+
+{
+
+"trait_type": "Footwear",
+
+"value": "Custom Kicks"
+
+}
+
+]
+
+}
